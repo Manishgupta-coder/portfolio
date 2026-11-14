@@ -155,21 +155,19 @@ export default function About() {
                 <span className="text-neutral-500 font-mono text-sm uppercase tracking-[0.2em] block mb-6">
                   Software Developer · SustainEco Systems & Services · Nov 2023 - Present
                 </span>
-                I work as a Software Developer at SustainEco Systems & Services in Noida. My experience also includes
-                a Software Developer role at SparxIT Solutions in Noida, where I built React.js features and worked
-                on API integration, responsive interfaces, and production support.
+                I am a Software Developer at SustainEco Systems & Services in Noida, with previous experience at
+                SparxIT Solutions building React.js features, integrating APIs, and supporting production
+                applications. My background is in frontend development, and I am expanding into backend development
+                with Java and Spring Boot.
               </p>
               <p>
-                At SparxIT, I engineered reusable UI components, integrated RESTful APIs, and developed responsive
-                interfaces. I focus on creating reliable, performant applications that are easy to use.
+                I enjoy building reusable, responsive interfaces and connecting them to dependable services. I care
+                about performance, accessibility, and code that stays clear and maintainable as products grow.
               </p>
               <p>
                 I earned my degree in Information Technology from Jaypee University of Information Technology
-                (JUIT), where I studied from 2019 to 2023.
-              </p>
-              <p>
-                I bring this education and professional experience together to build clear, maintainable software
-                and continue growing as a developer.
+                (JUIT), studying from 2019 to 2023. I bring that foundation to building thoughtful software across
+                the stack.
               </p>
             </motion.div>
           </div>

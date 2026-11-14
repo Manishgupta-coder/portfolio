@@ -6,12 +6,11 @@ const skillCategories = [
   {
     title: "Languages",
     items: [
+      "Java",
+      "C++",
       "HTML5",
       "CSS3",
       "JavaScript (ES6+)",
-      "TypeScript",
-      "C++",
-      "Java",
     ],
   },
   {
@@ -20,6 +19,7 @@ const skillCategories = [
       "React.js",
       "Redux",
       "React Query",
+      "Spring Boot",
       "Tailwind CSS",
       "Bootstrap",
       "jQuery",
@@ -32,17 +32,12 @@ const skillCategories = [
       "GitHub",
       "VS Code",
       "Postman",
-      "Webpack",
-      "Vite",
-      "npm / yarn",
     ],
   },
   {
     title: "Databases",
     items: [
       "SQL (MySQL)",
-      "Query & DB Performance Optimisation",
-      "localStorage / IndexedDB",
     ],
   },
   {
@@ -51,11 +46,9 @@ const skillCategories = [
       "RESTful API Integration",
       "Responsive Design",
       "Cross-Browser Compatibility",
-      "Agile / Scrum",
       "Code Reviews",
       "Debugging & Production Support",
       "CI/CD (Developer Workflow)",
-      "ADA / WCAG Accessibility",
     ],
   },
   {
@@ -128,8 +121,8 @@ export default function Skills() {
           Skills & Stack
         </h2>
         <p className="text-neutral-500 text-base md:text-lg font-light max-w-3xl mb-16 text-center md:text-left">
-          Technologies and practices I use to build scalable React applications, integrate APIs, and ship
-          accessible, production-ready web experiences—aligned with the focus in my About section.
+          Technologies and practices I use across responsive React interfaces and Java/Spring Boot
+          development, from API integration to accessible, production-ready applications.
         </p>
 
         <div className="space-y-16">

@@ -44,10 +44,11 @@ export default function Hero() {
           <FloatingShape />
         </Canvas>
       </div>
+      <div className="absolute inset-0 z-[1] bg-black/40" aria-hidden="true" />
       
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <motion.p
-          className="text-sm font-mono text-neutral-500 uppercase tracking-[0.35em] mb-6"
+          className="text-sm font-mono text-neutral-300 uppercase tracking-[0.35em] mb-6"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
@@ -60,27 +61,27 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
         >
-          SOFTWARE <br />
+          JAVA + React <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-neutral-500 to-white">
-            ENGINEER
+            DEVELOPER
           </span>
         </motion.h1>
         <motion.p
-          className="text-xs sm:text-sm font-mono text-neutral-600 uppercase tracking-[0.25em] mb-8"
+          className="text-xs sm:text-sm font-mono text-neutral-300 uppercase tracking-[0.25em] mb-8"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.35 }}
         >
-          3+ years · React · TypeScript · Production web apps
+          React · TypeScript · Java · Spring Boot
         </motion.p>
         <motion.p 
-          className="text-lg md:text-2xl text-neutral-400 max-w-2xl mx-auto font-light leading-relaxed"
+          className="text-lg md:text-2xl text-neutral-200 max-w-2xl mx-auto font-light leading-relaxed"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.5 }}
         >
-          I build scalable, responsive interfaces—REST APIs, performance tuning, and
-          accessible UI that ships to real users.
+          I build responsive web experiences with React and TypeScript, and I’m growing my backend toolkit with
+          Java and Spring Boot.
         </motion.p>
       </div>
     </section>
