@@ -153,21 +153,21 @@ export default function About() {
                   Manish Gupta
                 </strong>
                 <span className="text-neutral-500 font-mono text-sm uppercase tracking-[0.2em] block mb-6">
-                  Software Developer · SustainEco Systems & Services · Nov 2023 - Present
+                  Software Engineer · Groviya Information Technologies · Nov 2026 - Present
                 </span>
-                I am a Software Developer at SustainEco Systems & Services in Noida, with previous experience at
-                SparxIT Solutions building React.js features, integrating APIs, and supporting production
-                applications. My background is in frontend development, and I am expanding into backend development
-                with Java and Spring Boot.
+                I am a Software Engineer at Groviya Information Technologies in Noida, building React Native app
+                screens with Expo and Next.js web dashboards. Previously at Sparx IT Solutions, I shipped the
+                frontend for 8+ client web applications in React.js, TypeScript and Redux, from requirements
+                through to production release and ongoing support.
               </p>
               <p>
                 I enjoy building reusable, responsive interfaces and connecting them to dependable services. I care
                 about performance, accessibility, and code that stays clear and maintainable as products grow.
               </p>
               <p>
-                I earned my degree in Information Technology from Jaypee University of Information Technology
-                (JUIT), studying from 2019 to 2023. I bring that foundation to building thoughtful software across
-                the stack.
+                I earned my B.Tech in Information Technology from Jaypee University of Information Technology
+                (JUIT), Solan, studying from 2019 to 2023. I bring that foundation to building thoughtful software
+                across web and mobile.
               </p>
             </motion.div>
           </div>

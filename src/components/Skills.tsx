@@ -6,49 +6,97 @@ const skillCategories = [
   {
     title: "Languages",
     items: [
+      "JavaScript (ES6+)",
+      "TypeScript",
       "Java",
-      "C++",
       "HTML5",
       "CSS3",
-      "JavaScript (ES6+)",
     ],
   },
   {
-    title: "Frameworks / Libs",
+    title: "Web Frontend",
     items: [
       "React.js",
+      "React Hooks",
+      "Context API",
       "Redux",
       "React Query",
-      "Spring Boot",
-      "Tailwind CSS",
-      "Bootstrap",
-      "jQuery",
+      "Next.js (SSR, Routing)",
     ],
   },
   {
-    title: "Tools & Platforms",
+    title: "Mobile",
     items: [
-      "Git",
-      "GitHub",
-      "VS Code",
+      "React Native",
+      "Expo",
+      "EAS Build",
+      "Android Release Process",
+      "Device Camera",
+      "Device Location (GPS)",
+    ],
+  },
+  {
+    title: "Styling & UI",
+    items: [
+      "Tailwind CSS",
+      "Bootstrap",
+      "Responsive Web Design",
+      "Web Accessibility (WCAG)",
+      "Reusable Component Libraries",
+      "Figma",
+    ],
+  },
+  {
+    title: "Charts & Dashboards",
+    items: [
+      "Recharts",
+      "Chart.js",
+      "Interactive Dashboards",
+      "Data Tables",
+      "KPI Cards",
+      "Responsive Forms",
+    ],
+  },
+  {
+    title: "APIs & Auth",
+    items: [
+      "REST API Integration",
+      "JWT",
+      "Auth Token Handling",
+      "Role-Based Access",
       "Postman",
     ],
   },
   {
-    title: "Databases",
+    title: "Testing & Performance",
     items: [
-      "SQL (MySQL)",
+      "Jest",
+      "Unit & Integration Testing",
+      "Core Web Vitals (LCP, INP, CLS)",
+      "Lighthouse",
+      "Code Splitting & Lazy Loading",
+      "Memoization",
     ],
   },
   {
-    title: "Practices",
+    title: "Internationalization",
     items: [
-      "RESTful API Integration",
-      "Responsive Design",
-      "Cross-Browser Compatibility",
-      "Code Reviews",
-      "Debugging & Production Support",
-      "CI/CD (Developer Workflow)",
+      "i18n",
+      "Bilingual Hindi & English UI",
+      "Devanagari Rendering",
+    ],
+  },
+  {
+    title: "Tools & Practices",
+    items: [
+      "Git & GitHub",
+      "Pull Request Workflow",
+      "CI/CD",
+      "Vite",
+      "Webpack",
+      "Agile / Scrum",
+      "Production Support",
+      "VS Code",
     ],
   },
   {
@@ -121,8 +169,8 @@ export default function Skills() {
           Skills & Stack
         </h2>
         <p className="text-neutral-500 text-base md:text-lg font-light max-w-3xl mb-16 text-center md:text-left">
-          Technologies and practices I use across responsive React interfaces and Java/Spring Boot
-          development, from API integration to accessible, production-ready applications.
+          Technologies and practices I use across React.js web apps, React Native mobile apps and Next.js
+          dashboards, from API integration to accessible, production-ready applications.
         </p>
 
         <div className="space-y-16">

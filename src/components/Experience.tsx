@@ -3,9 +3,9 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 
 const timeline = [
-  { id: 1, type: "experience", title: "Software Developer", org: "SustainEco Systems & Services, Noida", date: "Nov 2023 - Present", side: "left" },
-  { id: 2, type: "experience", title: "Frontend Developer", org: "SparxIT Solutions, Noida", date: "Aug 2023 - Oct 2026", side: "right" },
-  { id: 3, type: "education", title: "Information Technology (IT)", org: "Jaypee University Of Information Technology (JUIT)", date: "2019 - 2023", side: "left" },
+  { id: 1, type: "experience", title: "Software Engineer", org: "Groviya Information Technologies Pvt. Ltd., Noida", date: "Nov 2026 - Present", side: "left" },
+  { id: 2, type: "experience", title: "Software Engineer", org: "Sparx IT Solutions Pvt. Ltd., Noida", date: "Aug 2023 - Oct 2026", side: "right" },
+  { id: 3, type: "education", title: "B.Tech, Information Technology", org: "Jaypee University of Information Technology (JUIT), Solan", date: "2019 - 2023", side: "left" },
 ];
 
 export default function Experience() {
@@ -32,7 +32,7 @@ export default function Experience() {
             style={{ height }}
           />
           
-          {timeline.map((item, index) => (
+          {timeline.map((item) => (
             <div key={item.id} className="relative mb-24 w-full flex flex-col md:flex-row justify-between items-start md:items-center pl-12 md:pl-0">
               {item.side === "left" ? (
                 <>

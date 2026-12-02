@@ -1,6 +1,6 @@
 "use client";
 import { motion } from 'framer-motion';
-import resumeUrl from '@/pdf/ManishGuptaResume.pdf?url';
+import { resumeUrl, resumeFileName } from '@/pdf/resume';
 
 export default function Footer() {
   return (
@@ -13,7 +13,7 @@ export default function Footer() {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          LET'S WORK <br /><span className="text-neutral-600">TOGETHER</span>
+          LET&apos;S WORK <br /><span className="text-neutral-600">TOGETHER</span>
         </motion.h2>
 
         <motion.div
@@ -23,7 +23,7 @@ export default function Footer() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <a href={resumeUrl} download="ManishGuptaResume.pdf" className="group relative px-8 py-4 bg-white text-black rounded-full font-bold text-lg overflow-hidden w-full md:w-auto inline-block text-center">
+          <a href={resumeUrl} download={resumeFileName} className="group relative px-8 py-4 bg-white text-black rounded-full font-bold text-lg overflow-hidden w-full md:w-auto inline-block text-center">
             <span className="relative z-10 flex items-center justify-center gap-2">
               Download CV
             </span>

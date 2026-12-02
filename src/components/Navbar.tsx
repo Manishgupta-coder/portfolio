@@ -1,7 +1,7 @@
 "use client";
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
-import resumeUrl from '@/pdf/ManishGuptaResume.pdf?url';
+import { resumeUrl, resumeFileName } from '@/pdf/resume';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -31,7 +31,7 @@ export default function Navbar() {
           <a href="#skills" className="hover:text-white transition-colors">Skills</a>
           <a href="#experience" className="hover:text-white transition-colors">Experience</a>
         </div>
-        <a href={resumeUrl} download="ManishGuptaResume.pdf" className="hidden md:inline-flex px-5 py-2 border border-white/20 rounded-full hover:bg-white hover:text-black transition-all">
+        <a href={resumeUrl} download={resumeFileName} className="hidden md:inline-flex px-5 py-2 border border-white/20 rounded-full hover:bg-white hover:text-black transition-all">
           Download CV
         </a>
       </div>

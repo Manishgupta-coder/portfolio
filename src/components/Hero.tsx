@@ -61,9 +61,9 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
         >
-          JAVA + React <br />
+          SOFTWARE <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-neutral-500 to-white">
-            DEVELOPER
+            ENGINEER
           </span>
         </motion.h1>
         <motion.p
@@ -72,7 +72,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.35 }}
         >
-          React · TypeScript · Java · Spring Boot
+          React.js · React Native · Next.js · TypeScript
         </motion.p>
         <motion.p 
           className="text-lg md:text-2xl text-neutral-200 max-w-2xl mx-auto font-light leading-relaxed"
@@ -80,8 +80,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.5 }}
         >
-          I build responsive web experiences with React and TypeScript, and I’m growing my backend toolkit with
-          Java and Spring Boot.
+          Software engineer with 3+ years building responsive web and mobile products with React.js,
+          React Native and Next.js.
         </motion.p>
       </div>
     </section>
